@@ -61,6 +61,8 @@ The interactive Excel dashboard provides a visual overview of retail sales perfo
 
 ![Retail Sales Dashboard](https://github.com/user-attachments/assets/af03d98a-f86b-479b-ab48-95e76e30537f)
 
+"D:\Mini Project\Retail_Sales_Analysis.xlsx"
+
 💼 Business Value
 
 This project demonstrates how Microsoft Excel can be used to:
